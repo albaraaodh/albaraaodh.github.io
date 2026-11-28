@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title description">
+  <title id="title">Star Shooter concept illustration</title>
+  <desc id="description">A spacecraft fires through a dark star field at asteroids. A score counter and three heart icons appear above the scene.</desc>
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11182a"/>
+      <stop offset="1" stop-color="#29365a"/>
+    </linearGradient>
+    <linearGradient id="ship" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6edff"/>
+      <stop offset="1" stop-color="#91a8e8"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="560" fill="url(#space)"/>
+  <g fill="#eaf0ff">
+    <circle cx="87" cy="85" r="2"/><circle cx="176" cy="221" r="1.5"/><circle cx="245" cy="127" r="2"/>
+    <circle cx="350" cy="72" r="1.5"/><circle cx="438" cy="204" r="2"/><circle cx="527" cy="98" r="1.5"/>
+    <circle cx="654" cy="155" r="2"/><circle cx="734" cy="66" r="1.5"/><circle cx="836" cy="211" r="2"/>
+    <circle cx="928" cy="103" r="1.5"/><circle cx="1095" cy="164" r="2"/><circle cx="1140" cy="78" r="1.5"/>
+    <circle cx="117" cy="367" r="1.5"/><circle cx="296" cy="461" r="2"/><circle cx="450" cy="390" r="1.5"/>
+    <circle cx="726" cy="447" r="1.5"/><circle cx="931" cy="371" r="2"/><circle cx="1080" cy="472" r="1.5"/>
+  </g>
+  <g opacity=".35" fill="#7286c6">
+    <circle cx="190" cy="340" r="75"/><circle cx="1018" cy="274" r="110"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="34" y="28" width="1132" height="60" rx="8" fill="#101629" stroke="#7186c5" stroke-opacity=".6"/>
+    <text x="66" y="66" fill="#dfe7ff" font-size="21" font-weight="700" letter-spacing="3">STAR SHOOTER</text>
+    <text x="825" y="65" fill="#b9c9ff" font-size="20" letter-spacing="2">SCORE</text>
+    <text x="930" y="65" fill="#fff" font-size="24" font-weight="700">01250</text>
+    <g transform="translate(1043 44)" fill="#f2769d">
+      <path d="M0 7C0-3 13-6 19 3 25-6 38-3 38 7c0 11-19 23-19 23S0 18 0 7Z"/>
+      <path d="M48 7C48-3 61-6 67 3 73-6 86-3 86 7c0 11-19 23-19 23S48 18 48 7Z"/>
+      <path d="M96 7C96-3 109-6 115 3 121-6 134-3 134 7c0 11-19 23-19 23S96 18 96 7Z"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#9bb3ff" stroke-width="2" opacity=".8">
+    <path d="M735 179l8-21m14 43 12-11m-71 101 14 8m294 39 15-15m-38 155 17 2"/>
+  </g>
+  <g transform="translate(855 208)" fill="#8d98b2" stroke="#c1cbea" stroke-width="3">
+    <path d="M15 12 53 0l32 21 5 35-24 29-39-5L5 53Z"/>
+    <path d="m25 30 16-8m18 27 13 6m-43 11 8 8" fill="none" opacity=".65"/>
+  </g>
+  <g transform="translate(1031 307)" fill="#717d9b" stroke="#b8c5e5" stroke-width="3">
+    <path d="m20 6 36-4 21 24-5 35-31 16-34-18-4-31Z"/>
+    <path d="m22 27 15-8m20 29 10 5" fill="none" opacity=".7"/>
+  </g>
+  <g transform="translate(665 330)" fill="#78859f" stroke="#b8c5e5" stroke-width="3">
+    <path d="m18 5 34 3 17 24-10 34-32 10L4 53 2 22Z"/>
+  </g>
+  <g filter="url(#glow)">
+    <path d="M365 347h407" stroke="#79e3ff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M365 372h325" stroke="#64a8ff" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="772" cy="347" r="7" fill="#d7fbff"/>
+  </g>
+  <g transform="translate(237 284)">
+    <path d="M112 0 206 148 112 121 18 148Z" fill="url(#ship)" stroke="#dce6ff" stroke-width="4"/>
+    <path d="m112 27 44 91-44-13-44 13Z" fill="#4a5e92"/>
+    <path d="m91 132 21 54 21-54-21 7Z" fill="#ffc36d" filter="url(#glow)"/>
+    <path d="M18 148 0 174l65-19m141-7 18 26-65-19" fill="#7386bd"/>
+    <circle cx="112" cy="84" r="14" fill="#a5f2ff"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#cbd6f4">
+    <text x="42" y="515" font-size="16" letter-spacing="2">WASD  MOVE</text>
+    <text x="190" y="515" font-size="16" letter-spacing="2">SPACE  FIRE</text>
+    <text x="1045" y="515" font-size="14" text-anchor="end" opacity=".72">CONCEPT ART</text>
+  </g>
+</svg>
